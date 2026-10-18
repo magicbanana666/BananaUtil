@@ -1,6 +1,6 @@
 # BananaUtil
 
-Small library for **Hats Reinvented** on Minecraft 26.1.2 (NeoForge):
+Small library for **Hats Reinvented** on Minecraft 26.1.2 (Fabric, needs Fabric API):
 
 - Tabula (`.tbl`) model reading and baking into vanilla `ModelPart`s
 - `HeadLocator`: finds the head of any entity model (vanilla or modded) and the top of the skull, no per-mob data needed
