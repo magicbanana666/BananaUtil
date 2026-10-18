@@ -6,6 +6,7 @@ import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.renderer.rendertype.RenderType;
+import net.minecraft.client.renderer.rendertype.RenderTypes;
 import net.minecraft.core.Direction;
 
 import java.util.ArrayList;
@@ -99,7 +100,11 @@ public final class BakedTabulaModel
         }
         for(ModelPart root : roots)
         {
-            collector.submitModelPart(root, poseStack, renderType, light, overlay, null, false, foil, tint, null, outlineColor);
+            collector.submitModelPart(root, poseStack, renderType, light, overlay, null, tint, null, outlineColor);
+            if(foil)
+            {
+                collector.order(1).submitModelPart(root, poseStack, RenderTypes.entityGlint(), light, overlay, null, -1, null, 0);
+            }
         }
         if(scaled)
         {
