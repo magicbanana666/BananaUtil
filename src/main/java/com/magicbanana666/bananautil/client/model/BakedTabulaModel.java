@@ -100,10 +100,10 @@ public final class BakedTabulaModel
         }
         for(ModelPart root : roots)
         {
-            collector.submitModelPart(root, poseStack, renderType, light, overlay, null, tint, null, outlineColor);
+            collector.submitModelPart(root, poseStack, renderType, light, overlay, null, tint, outlineColor);
             if(foil)
             {
-                collector.order(1).submitModelPart(root, poseStack, RenderTypes.entityGlint(), light, overlay, null, -1, null, 0);
+                collector.order(1).submitModelPart(root, poseStack, RenderTypes.patternedShieldGlint(), light, overlay, null, -1, 0);
             }
         }
         if(scaled)
